@@ -1,5 +1,5 @@
 #  Books  
-<br>https://www.goodreads.com/user/show/47444885-andrew-braye <br><br>
+<br>https://www.goodreads.com/user/show/47444885-andrew-braye <br>
 ### Currently reading:
 # Big Mind by Geoff Mulgan CEO of Nesta <br>
 * https://en.wikipedia.org/wiki/Geoff_Mulgan![New power]<br>https://twitter.com/geoffmulgan/media
