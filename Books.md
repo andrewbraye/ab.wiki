@@ -1,16 +1,18 @@
 # Books  
 
-Table of useful books. 
-**Refenrece points**. 
-- Good reads
-- Amazon
-- Personal cubes
+Good reads - https://www.goodreads.com/user/show/47444885-andrew-braye
 
-**Currnet Books** / Reference points
-- Antifragile. 
+**Current Books** / Reference points
+
+**[Antifragile: Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)**
+*  <br> https://en.wikipedia.org/wiki/Antifragile
+* ![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
+* KanBan as antifragile <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
+* 
+
 - KanBan
-- We the poeple. 
-- Big Mind. 
+- We the people. 
+- Big Mind.
 - 
 
 **Other Books**
