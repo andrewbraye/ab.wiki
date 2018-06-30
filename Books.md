@@ -1,14 +1,13 @@
 # Books  
+<br> Good reads - https://www.goodreads.com/user/show/47444885-andrew-braye <br><br>
+**Current reading and integration:**
 
-Good reads - https://www.goodreads.com/user/show/47444885-andrew-braye
-
-**Current Books** / Reference points
-
-**[Antifragile: Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)**
+**[Antifragile: Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)** <br> ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
 *  <br> https://en.wikipedia.org/wiki/Antifragile
-* ![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
+* [Blog](https://bsahely.com/2017/12/18/antifragile-by-nassim-nicholas-taleb/)<br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 * KanBan as antifragile <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
-* 
+* Agile and Antifragile <br>https://www.slideshare.net/LucTaesch/antifragile-financemeetupv4 <br> ![Antifragile and lean](https://image.slidesharecdn.com/antifragilefinancemeetupv4-140424040108-phpapp02/95/agile-and-antifragile-4-638.jpg?cb=1398312309)
+* https://www.linkedin.com/pulse/antifragile-lifestyle-art-making-right-mistakes-ilkka-kakko/
 
 - KanBan
 - We the people. 
@@ -16,8 +15,8 @@ Good reads - https://www.goodreads.com/user/show/47444885-andrew-braye
 - 
 
 **Other Books**
-- Reinventing orgisations. 
-- Goal. 
+- Reinventing organisations. 
+- The Goal. 
 - Lean
 - Agile. 
 
