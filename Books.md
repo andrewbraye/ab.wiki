@@ -1,5 +1,6 @@
 # Books  
-<br> Good reads - https://www.goodreads.com/user/show/47444885-andrew-braye <br><br>
+<br>https://www.goodreads.com/user/show/47444885-andrew-braye <br><br>
+
 **Current reading and integration:**
 
 **[Antifragile: Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)** <br> ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
@@ -11,7 +12,7 @@
 * https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398
 
 **Work Rules!: Insights from Inside Google**
-- Project Oxygen <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
+- Project Oxygen: <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
 - Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
 **Books list**
@@ -20,7 +21,8 @@
 - Lean
 - Agile. 
 - KanBan
-- We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif) 
+- We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>![Consent based decision making](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
+
 - Big Mind.
 - New Power <br> ![New power](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png)
 
@@ -32,6 +34,4 @@ Models
 
 
 
-![Consent based decision making]
-(https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
 
