@@ -1,7 +1,12 @@
 # Books  
 <br>https://www.goodreads.com/user/show/47444885-andrew-braye <br><br>
 
-**Current reading and integration:**
+**Current reading**
+* Big Mind by Geoff Mulgan CEO of Nesta<br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
+- New Power <br> ![New power](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png) <br>
+
+
+**Integration:**
 
 **[Antifragile: Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)** <br> ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
 *  <br> https://en.wikipedia.org/wiki/Antifragile
@@ -16,15 +21,16 @@
 - Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
 **Books list**
-- Reinventing organisations. 
-- The Goal. 
-- Lean
-- Agile. 
+* Reinventing organisations. 
 - KanBan
-- We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>![Consent based decision making](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
+* Flow
+<br>
+* The Goal. 
+* Lean
+* Agile. 
 
-- Big Mind.
-- New Power <br> ![New power](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png)
+* We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
+
 
 Models
 
