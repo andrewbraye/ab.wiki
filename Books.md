@@ -8,32 +8,30 @@
 * KanBan as antifragile <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
 * Agile and Antifragile <br>https://www.slideshare.net/LucTaesch/antifragile-financemeetupv4 <br> ![Antifragile and lean](https://image.slidesharecdn.com/antifragilefinancemeetupv4-140424040108-phpapp02/95/agile-and-antifragile-4-638.jpg?cb=1398312309)
 * https://www.linkedin.com/pulse/antifragile-lifestyle-art-making-right-mistakes-ilkka-kakko/
+* https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398
 
-- KanBan
-- We the people. 
-- Big Mind.
-- 
+**Work Rules!: Insights from Inside Google**
+- Project Oxygen <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
+- Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
-**Other Books**
+**Books list**
 - Reinventing organisations. 
 - The Goal. 
 - Lean
 - Agile. 
+- KanBan
+- We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif) 
+- Big Mind.
+- New Power <br> ![New power](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png)
 
-Frame works. 
+Models
 
-**ReWork**
-- Project Oxygen 
-![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
-- Project Aristotle 
-![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
+![Rubric](http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
 
-https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398
 
-![Rubric]
-(http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
-![New power](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png)
-![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
+
+
+
 ![Consent based decision making]
 (https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
 
