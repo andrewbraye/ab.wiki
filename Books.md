@@ -1,12 +1,14 @@
-# Books  
+#  Books  
 <br>https://www.goodreads.com/user/show/47444885-andrew-braye <br><br>
+### Currently reading:
+# Big Mind by Geoff Mulgan CEO of Nesta <br>
+* https://en.wikipedia.org/wiki/Geoff_Mulgan![New power]<br>https://twitter.com/geoffmulgan/media
+*<br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>
+*<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
 
-**Current reading**
-* Big Mind by Geoff Mulgan CEO of Nesta<br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
-- New Power <br> ![New power](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png) <br>
-
-
-**Integration:**
+### Integration
+# New Power <br> 
+*<br> (https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png) <br> 
 
 **[Antifragile: Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)** <br> ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
 *  <br> https://en.wikipedia.org/wiki/Antifragile
@@ -20,20 +22,27 @@
 - Project Oxygen: <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
 - Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
+#  We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
+* Consent based decision making. 
+* Meeting format
+*  
+
 **Books list**
 * Reinventing organisations. 
-- KanBan
+* KanBan
 * Flow
-<br>
-* The Goal. 
+* Creating Intelligent Teams: Leading with Relationship Systems Intelligence
+* The Goal
 * Lean
-* Agile. 
+* Agile
+* Back of a Napkin
 
-* We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
 
+# Models
+Self Directed Learning
+http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organizations.html<br>![Self Directed Learning](http://www.eiconsortium.org/images/misc_images/developing_emotionally_intelligent_organizations_figure1.gif)
 
-Models
-
+Rubric - Peergrade
 ![Rubric](http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
 
 
