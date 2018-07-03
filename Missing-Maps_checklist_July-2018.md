@@ -14,16 +14,16 @@ Physical:
 * Polaroid camera and film
 * Battery packs x 2
 * MM stickers
-
-Maybe
-* Extension leads ?
-*
+* Mac to screen cable
 
 A4 Paper:
 * 10 x MM on A4 - https://wiki.openstreetmap.org/w/images/a/a3/Missing-Maps-logo.jpg
 * Attendees list x 3 single sided - https://www.eventbrite.co.uk/o/the-missing-maps-amp-humanitarian-openstreetmap-team-hot-6862565027
 * Arrow - https://images.homedepot-static.com/productImages/a810e8c9-9c40-44f9-a01c-eeaa5ac9c88d/svn/stencil-ease-commercial-stencils-cc0081m-64_1000.jpg
 * How to host a mapathoh - x 1 - https://www.missingmaps.org/assets/downloads/mapathon-materials/english/How_to_Host_a_Mapathon_EN.pdf 
-*
-* 
-* 
+
+Maybe
+* Extension leads ?
+
+Need
+* MM Tshirts. 
