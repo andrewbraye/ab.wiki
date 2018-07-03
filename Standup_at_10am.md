@@ -20,19 +20,18 @@
 |*Calender*|||||
 ||||||
 
-
-Standup Reference points<br>
+Standup reference points<br>
 * https://en.wikipedia.org/wiki/Stand-up_meeting
 * https://www.martinfowler.com/articles/itsNotJustStandingUp.html
+* https://hygger.io/blog/what-do-you-know-about-the-daily-kanban-stand-up/
 ![Standup meeting example](https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg)<br>
-- https://hygger.io/blog/what-do-you-know-about-the-daily-kanban-stand-up/
+
 
 How can we best organise ourselves today in an antifrgile way? Who, what, when, what next?
  - Adaptability: The leader makes each standup their own
  - Optionality: Evolve it over time to make it more effective and enjoyable. 
  - Capability:
- 
- 
+  
 # SIMS call rubric
 |Rounds|Great|Good|Sad||
 |:-----|:-----|:-----|:-----|:-----|
@@ -42,57 +41,3 @@ How can we best organise ourselves today in an antifrgile way? Who, what, when, 
 |Emergent Agenda|||||
 |Take Aways|||||
   
-|Qualities|Great :-B|Good :-)|Ok :-/|Sad :-(|
-|:-----|:-----|:-----|:-----|:-----|
-|Purpose|further the purpose of the group, created energy to deal with issues and deal||||
-|Time|||||
-|Action Orientated|||||
-|Peer connections|||||
-|Sound quality|call quality issues reaised in real time, backups used, mutted by defaul|||background noise not acknoleged and dealt with|
-
-|Qualities|Great|:-)|:-/|:-(|
-|:-----|:-----|:-----|:-----|:-----|
-|Purpose|||||
-|Meaningful Numbers|||||
-|Peer|All valued||||
-|Corordiation|Calender updated, events acknoleged ||||
-|Collaboration|||||
-|Connection qulaity|||||
-|Time|<60 min, feels useful, ||||
-
-  
-
-# Formating
-https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-
-![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
-
-**bold**
-
-*Italic*
-
-Lists
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
-- [x] list syntax required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
-
-Lists
-(In this example, leading and trailing spaces are shown with with dots: ⋅)
-
-1. First ordered list item
-2. Another item
-⋅⋅* Unordered sub-list. 
-1. Actual numbers don't matter, just that it's a number
-⋅⋅1. Ordered sub-list
-4. And another item.
-
-⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
-
-⋅⋅⋅To have a line break without a paragraph, you will need to use two trailing spaces.⋅⋅
-⋅⋅⋅Note that this line is separate, but within the same paragraph.⋅⋅
-⋅⋅⋅(This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
-
-* Unordered list can use asterisks
-- Or minuses
-+ Or pluses
