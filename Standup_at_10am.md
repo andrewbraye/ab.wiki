@@ -22,7 +22,8 @@
 
 
 Standup Reference points<br>
-https://en.wikipedia.org/wiki/Stand-up_meeting
+* https://en.wikipedia.org/wiki/Stand-up_meeting
+* https://www.martinfowler.com/articles/itsNotJustStandingUp.html
 ![Standup meeting example](https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg)<br>
 - https://hygger.io/blog/what-do-you-know-about-the-daily-kanban-stand-up/
 
