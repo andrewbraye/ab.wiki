@@ -1,21 +1,19 @@
-
 <br>https://www.goodreads.com/user/show/47444885-andrew-braye <br>
-### Currently reading:
+# Current:
 Signals by Pippa Malmgren
-https://images.gr-assets.com/books/1464295414l/30297383.jpg
-* TA
+![](https://images.gr-assets.com/books/1464295414l/30297383.jpg)
 
 # Big Mind by Geoff Mulgan CEO of Nesta <br>
 * https://en.wikipedia.org/wiki/Geoff_Mulgan![New power]<br>https://twitter.com/geoffmulgan/media
 *<br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>
 *<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
 
-* Reinventing organisations. 
 Antifragile. 
 * KanBan
 * Flow
 * The Goal
 * Creating Intelligent Teams: Leading with Relationship Systems Intelligence
+* Reinventing organisations
 
 
 ![ Antifragile : Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)** <br> ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
