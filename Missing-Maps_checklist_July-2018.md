@@ -21,6 +21,7 @@ A4 Paper:
 * Attendees list x 3 single sided - https://www.eventbrite.co.uk/o/the-missing-maps-amp-humanitarian-openstreetmap-team-hot-6862565027
 * Arrow - https://images.homedepot-static.com/productImages/a810e8c9-9c40-44f9-a01c-eeaa5ac9c88d/svn/stencil-ease-commercial-stencils-cc0081m-64_1000.jpg
 * How to host a mapathoh - x 1 - https://www.missingmaps.org/assets/downloads/mapathon-materials/english/How_to_Host_a_Mapathon_EN.pdf 
+* Roles list Evolution - https://wiki.openstreetmap.org/wiki/Missing_Maps_Project#London_Mapathon_collaborations_.28work.29_in_progress
 
 Maybe
 * Extension leads ?
