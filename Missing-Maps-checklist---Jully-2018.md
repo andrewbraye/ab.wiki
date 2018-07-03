@@ -1,0 +1,30 @@
+
+Create: 
+
+Physical:
+* 10 x sharpies
+* 10 x Pens
+* 10 x post it note packs (possible retro) 
+* Tape x 3
+* Blue tack
+* Cable ties x 20
+* Name tags roll x 3 
+* Mifi
+* Clicker
+* Polaroid camera and film
+* Battery packs x 2
+* 
+
+Maybe
+* Extension leads ?
+*
+
+A4 Paper:
+* 10 x MM on A4 - https://wiki.openstreetmap.org/w/images/a/a3/Missing-Maps-logo.jpg
+* Attendees list x 3 single sided - https://www.eventbrite.co.uk/o/the-missing-maps-amp-humanitarian-openstreetmap-team-hot-6862565027
+* Arrow - https://images.homedepot-static.com/productImages/a810e8c9-9c40-44f9-a01c-eeaa5ac9c88d/svn/stencil-ease-commercial-stencils-cc0081m-64_1000.jpg
+
+* 
+*
+* 
+* 
