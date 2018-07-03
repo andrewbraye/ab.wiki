@@ -1,6 +1,4 @@
-# Standup at 10am
-
-**Success:**
+**Succes / Rubric:**
  - 10am start and < 10 mim for updates. 
  - Opt in space created for updates and take aways as it might be useful to anyone in the room. 
  - Energy created for ** operationally actionable** work and coordination, alignment and learning opportunities. 
