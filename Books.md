@@ -1,6 +1,11 @@
-#  Books  
 <br>https://www.goodreads.com/user/show/47444885-andrew-braye <br>
 ### Currently reading:
+# Big Mind by Geoff Mulgan CEO of Nesta <br>
+
+Signals by Pippa Malmgren
+https://images.gr-assets.com/books/1464295414l/30297383.jpg
+* TA
+
 # Big Mind by Geoff Mulgan CEO of Nesta <br>
 * https://en.wikipedia.org/wiki/Geoff_Mulgan![New power]<br>https://twitter.com/geoffmulgan/media
 *<br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>
