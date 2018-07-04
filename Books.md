@@ -1,7 +1,8 @@
 <br>https://www.goodreads.com/user/show/47444885-andrew-braye <br>
 # Current:
 Signals by Pippa Malmgren <br>
-* <br>![](https://images.gr-assets.com/books/1464295414l/30297383.jpg)
+* book cover 
+<br>![](https://images.gr-assets.com/books/1464295414l/30297383.jpg)
 
 # Antifragile
 * Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
@@ -20,8 +21,8 @@ Signals by Pippa Malmgren <br>
 
 # Google 
 **Work Rules!: Insights from Inside Google**
-- Project Oxygen: <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
-- Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
+* Project Oxygen: <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
+* Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
 # The Goal
 * https://en.wikipedia.org/wiki/The_Goal_(novel)
