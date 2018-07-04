@@ -9,18 +9,20 @@ Signals by Pippa Malmgren <br>
 ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
 *  <br> https://en.wikipedia.org/wiki/Antifragile
 * ![Blog](https://bsahely.com/2017/12/18/antifragile-by-nassim-nicholas-taleb/)<br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
+
+#KanBan
 * KanBan as antifragile <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
   <br> ![]http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 * Agile and Antifragile <br>https://www.slideshare.net/LucTaesch/antifragile-financemeetupv4 <br> ![Antifragile and lean](https://image.slidesharecdn.com/antifragilefinancemeetupv4-140424040108-phpapp02/95/agile-and-antifragile-4-638.jpg?cb=1398312309)
 * https://www.linkedin.com/pulse/antifragile-lifestyle-art-making-right-mistakes-ilkka-kakko/
 * https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398
+* ![Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
+
+# Google 
 **Work Rules!: Insights from Inside Google**
 - Project Oxygen: <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
 - Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
-# Antifragile. 
-* KanBan
-![Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 * Flow
 * We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
 * Consent based decision making. https://agileorganizations.io/ <br> 
