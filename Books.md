@@ -27,11 +27,13 @@ Signals by Pippa Malmgren <br>
 - Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
 # The Goal
-* <br>![]()https://chronologist.com/assets/images/toc-and-ta-in-software-engineering/FIG-toc-5fs.jpg)
+* <br>![](https://upload.wikimedia.org/wikipedia/en/0/0e/The-goal-bookcover.jpg)
+* <br>![](https://chronologist.com/assets/images/toc-and-ta-in-software-engineering/FIG-toc-5fs.jpg)
 
 # Flow
 * <br>![http://alifeofflow.com/wp-content/uploads/2016/11/flow21-768x768.png)
-* <br>![]()
+* <br>![](https://i.pinimg.com/originals/a2/ca/3d/a2ca3d0cd3fd42989a8d67a77369177a.jpg)
+* <br>![](https://newsroom.mediadesign.de/wp-content/uploads/2017/01/flow-02.png)
 
 # Sociocracy
 * We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
