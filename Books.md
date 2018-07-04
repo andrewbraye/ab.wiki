@@ -6,9 +6,6 @@ Signals by Pippa Malmgren <br>
 # Antifragile
 * Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
 * https://en.wikipedia.org/wiki/Antifragile
-* <br>![](https://www.goodreads.com/book/show/13530973-antifragile)
-* <br>![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
-* <br>![Blog](https://bsahely.com/2017/12/18/antifragile-by-nassim-nicholas-taleb/)
 * <br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 
 # KanBan
@@ -27,18 +24,24 @@ Signals by Pippa Malmgren <br>
 - Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
 # The Goal
+* https://en.wikipedia.org/wiki/The_Goal_(novel)
 * <br>![](https://upload.wikimedia.org/wikipedia/en/0/0e/The-goal-bookcover.jpg)
 * <br>![](https://chronologist.com/assets/images/toc-and-ta-in-software-engineering/FIG-toc-5fs.jpg)
 
 # Flow
+* https://en.wikipedia.org/wiki/Flow_(psychology)
 * <br>![http://alifeofflow.com/wp-content/uploads/2016/11/flow21-768x768.png)
 * <br>![](https://i.pinimg.com/originals/a2/ca/3d/a2ca3d0cd3fd42989a8d67a77369177a.jpg)
 * <br>![](https://newsroom.mediadesign.de/wp-content/uploads/2017/01/flow-02.png)
 
 # Sociocracy
-* We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
+* https://en.wikipedia.org/wiki/Sociocracy
+* We the people and Sociocracy <br> ![](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
+* <br> ![](https://i1.wp.com/funologist.org/wp-content/uploads/2014/08/decision-evolution.jpg?ssl=1)
 * Consent based decision making. https://agileorganizations.io/ 
+* <br> ![](https://i.pinimg.com/originals/7c/c5/d9/7cc5d94dd93fee4d605027d6fc2591e7.jpg)
 * <br> ![](https://agileorganizations.io/img/cdm.png)
+
 
 
 ![]()
