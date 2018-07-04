@@ -5,12 +5,13 @@ Signals by Pippa Malmgren <br>
 
 # Antifragile
 * Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
-* ![Antifragile](https://www.goodreads.com/book/show/13530973-antifragile)** <br> 
-![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
-*  <br> https://en.wikipedia.org/wiki/Antifragile
-* ![Blog](https://bsahely.com/2017/12/18/antifragile-by-nassim-nicholas-taleb/)<br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
+* https://en.wikipedia.org/wiki/Antifragile
+* ![](https://www.goodreads.com/book/show/13530973-antifragile)
+* ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
+* ![Blog](https://bsahely.com/2017/12/18/antifragile-by-nassim-nicholas-taleb/)
+* ![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 
-#KanBan
+# KanBan
 * KanBan as antifragile <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
   <br> ![]http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 * Agile and Antifragile <br>https://www.slideshare.net/LucTaesch/antifragile-financemeetupv4 <br> ![Antifragile and lean](https://image.slidesharecdn.com/antifragilefinancemeetupv4-140424040108-phpapp02/95/agile-and-antifragile-4-638.jpg?cb=1398312309)
