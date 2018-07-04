@@ -3,20 +3,24 @@
 Signals by Pippa Malmgren
 ![](https://images.gr-assets.com/books/1464295414l/30297383.jpg)
 
-# Big Mind by Geoff Mulgan CEO of Nesta <br>
-* https://en.wikipedia.org/wiki/Geoff_Mulgan![New power]<br>https://twitter.com/geoffmulgan/media
-*<br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>
-*<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
 
 Antifragile. 
 * KanBan
+![Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 * Flow
+* We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
+* Consent based decision making. https://agileorganizations.io/ <br> 
+![](https://agileorganizations.io/img/cdm.png)
+* Meeting format
+*  
+
 * The Goal
 * Creating Intelligent Teams: Leading with Relationship Systems Intelligence
 * Reinventing organisations
 
 
-![ Antifragile : Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)** <br> ![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
+![ Antifragile : Things That Gain From Disorder is a book by Nassim Nicholas Taleb](https://www.goodreads.com/book/show/13530973-antifragile)** <br> 
+![Book cover](https://images.penguinrandomhouse.com/cover/9780679645276)
 *  <br> https://en.wikipedia.org/wiki/Antifragile
 * ![Blog](https://bsahely.com/2017/12/18/antifragile-by-nassim-nicholas-taleb/)<br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 * KanBan as antifragile <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
@@ -28,15 +32,17 @@ Antifragile.
 - Project Oxygen: <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
 - Project Aristotle <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
-### Integration
-# New Power <br> 
+## Integration:
+
+### Big Mind by Geoff Mulgan CEO of Nesta <br>
+* https://en.wikipedia.org/wiki/Geoff_Mulgan![New power]<br>https://twitter.com/geoffmulgan/media
+*<br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>
+*<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
+
+#### New Power <br> 
 *<br> (https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png) <br> 
 
 
-#  We the people and Sociocracy <br> ![sociocracy](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)<br>
-* Consent based decision making. 
-* Meeting format
-*  
 
 **Books list**
 * Lean
