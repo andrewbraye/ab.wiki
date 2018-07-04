@@ -41,10 +41,7 @@ Signals by Pippa Malmgren <br>
 * Consent based decision making. https://agileorganizations.io/ 
 * <br> ![](https://i.pinimg.com/originals/7c/c5/d9/7cc5d94dd93fee4d605027d6fc2591e7.jpg)
 * <br> ![](https://agileorganizations.io/img/cdm.png)
-
-
-
-![]()
+* <br>![](https://agileorganizations.io/img/big-picture.png)
 
 
 ### Big Mind by Geoff Mulgan CEO of Nesta <br>
