@@ -1,12 +1,15 @@
 <br>https://www.goodreads.com/user/show/47444885-andrew-braye <br>
 # Current:
-Signals by Pippa Malmgren <br>
-* book cover 
-<br>![](https://images.gr-assets.com/books/1464295414l/30297383.jpg)
+The Optimists Guide to the Future by Mark Stevenson<br>
+https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
+<br>![](https://images.gr-assets.com/books/1358742247l/10346841.jpg)
 
 # Antifragile
 * Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
 * https://en.wikipedia.org/wiki/Antifragile
+<br>![](https://images-na.ssl-images-amazon.com/images/I/419QSJTZ%2BbL._SX322_BO1,204,203,200_.jpg)
+<br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
+<br>![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
 <br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 
 # KanBan
