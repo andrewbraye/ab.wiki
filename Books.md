@@ -6,11 +6,10 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 
 # KanBan
 * https://www.adventureswithagile.com/2017/02/15/understanding-switch-scrum-kanban/
-<br> ![](https://i1.wp.com/www.adventureswithagile.com/wp-content/uploads/2016/02/Simple-kanban-board-.jpg?fit=2355%2C1404&ssl=1)
-<br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
 * https://www.linkedin.com/pulse/antifragile-lifestyle-art-making-right-mistakes-ilkka-kakko/
-<br>![](https://images-na.ssl-images-amazon.com/images/I/51MT4Few%2BIL._SX322_BO1,204,203,200_.jpg)
+<br> ![](https://i1.wp.com/www.adventureswithagile.com/wp-content/uploads/2016/02/Simple-kanban-board-.jpg)
 <br>![](https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398)
+<br>![](https://images-na.ssl-images-amazon.com/images/I/51MT4Few%2BIL._SX322_BO1,204,203,200_.jpg)
 <br>![Depth of Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 
 # Antifragile by Nassim 
@@ -19,6 +18,7 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 <br>![](https://images-na.ssl-images-amazon.com/images/I/419QSJTZ%2BbL._SX322_BO1,204,203,200_.jpg)
 <br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
 <br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
+<br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
 
 # Drive by Daniel Pink
 <br>![](https://image.slidesharecdn.com/greatbookdrive-bydanpink-160104221114/95/great-book-about-motivation-drive-by-dan-pink-3-638.jpg?cb=1451947255)
@@ -27,11 +27,12 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 
 # Google 
 **Work Rules!: Insights from Inside Google**
-* Project Oxygen: <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
-* Project Aristotle <br>
-![(https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
+* Project Oxygen:
+<br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
+* Project Aristotle 
+<br>![(https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
-# The Goal
+# The Goal By Eliyahu Goldratt
 * https://en.wikipedia.org/wiki/The_Goal_(novel)
 <br>![](https://upload.wikimedia.org/wikipedia/en/0/0e/The-goal-bookcover.jpg)
 <br>![](https://chronologist.com/assets/images/toc-and-ta-in-software-engineering/FIG-toc-5fs.jpg)
