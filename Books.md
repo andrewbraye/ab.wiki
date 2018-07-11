@@ -13,21 +13,17 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 <br>![](https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398)
 <br>![Depth of Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 
-
-* Obeya room 
-<br> https://en.wikipedia.org/wiki/Obeya 
-<br> https://www.graphicproducts.com/articles/obeya-in-the-workplace-an-overview/
-<br> http://alexsibaja.blogspot.com/2014/08/obeya-war-room-powerful-visual.html
-<br> http://www.industryweek.com/lean-six-sigma/obeya-brain-lean-enterprise
-<br>![](https://image.slidesharecdn.com/obeya-presentation-150825130415-lva1-app6891/95/obeya-presentation-7-638.jpg?cb=1440508069)
-<br>![](http://1.bp.blogspot.com/-NPDgCRGiGJU/U_48dajBYmI/AAAAAAAAAXA/piq7H6wCtw8/s1600/obeya%2B1.png)
-
-# Antifragile
+# Antifragile by Nassim 
 * Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
 * https://en.wikipedia.org/wiki/Antifragile
 <br>![](https://images-na.ssl-images-amazon.com/images/I/419QSJTZ%2BbL._SX322_BO1,204,203,200_.jpg)
 <br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
 <br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
+
+# Drive by Daniel Pink
+<br>![](https://image.slidesharecdn.com/greatbookdrive-bydanpink-160104221114/95/great-book-about-motivation-drive-by-dan-pink-3-638.jpg?cb=1451947255)
+<br>![](https://i.pinimg.com/originals/4e/27/d7/4e27d7e915be96873872baba73f8a702.jpg)
+<br>![](https://image.slidesharecdn.com/greatbookdrive-bydanpink-160104221114/95/great-book-about-motivation-drive-by-dan-pink-3-638.jpg)
 
 # Google 
 **Work Rules!: Insights from Inside Google**
@@ -79,5 +75,13 @@ http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organiza
 <br>![Experience map](http://www.ux-lady.com/wp-content/uploads/2013/03/time-line-exp-map-starbucks.jpg)
 * Rubric - Peergrade
 ![Rubric](http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
+* Obeya room / Kanban
+<br> https://en.wikipedia.org/wiki/Obeya 
+<br> https://www.graphicproducts.com/articles/obeya-in-the-workplace-an-overview/
+<br> http://alexsibaja.blogspot.com/2014/08/obeya-war-room-powerful-visual.html
+<br> http://www.industryweek.com/lean-six-sigma/obeya-brain-lean-enterprise
+<br>![](https://image.slidesharecdn.com/obeya-presentation-150825130415-lva1-app6891/95/obeya-presentation-7-638.jpg?cb=1440508069)
+<br>![](http://1.bp.blogspot.com/-NPDgCRGiGJU/U_48dajBYmI/AAAAAAAAAXA/piq7H6wCtw8/s1600/obeya%2B1.png)
+
 
 * <br>![]()
