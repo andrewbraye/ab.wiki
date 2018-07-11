@@ -31,7 +31,7 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 * Project Oxygen:
 <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
 * Project Aristotle 
-<br>![(https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
+<br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
 # The Goal By Eliyahu Goldratt
 * https://en.wikipedia.org/wiki/The_Goal_(novel)
