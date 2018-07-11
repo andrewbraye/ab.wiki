@@ -78,6 +78,17 @@ http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organiza
 * Rubric - Peergrade
 ![Rubric](http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
 
+# OKRs
+* Measure what Matters by John Doer
+<br> https://www.goodreads.com/author/list/440138.John_Doerr
+<br>![](https://images.gr-assets.com/books/1521104315l/39286958.jpg)
+* 4dx - Four Disciplines of Execution
+<br>![](https://images.gr-assets.com/books/1521104315l/39286958.jpg)
+<br>![](https://strategicdiscipline.positioningsystems.com/hs-fs/hub/78084/file-15609636-jpg/images/4dx_model_(4_disciplines_of_execution)_chart-resized-600.jpg)
+* Radical Focus
+
+- 
+
 * Agile 
 <br>![](https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Organization/Our%20Insights/The%20five%20trademarks%20of%20agile%20organizations%20new/SVGZ_5-trademarks-agile-orgs_ex2.ashx)
 
