@@ -22,7 +22,7 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 <br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
 
 # Drive by Daniel Pink
-<br>![](https://i.pinimg.com/originals/4e/27/d7/4e27d7e915be96873872baba73f8a702.jpg)
+* <br>![](https://i.pinimg.com/originals/4e/27/d7/4e27d7e915be96873872baba73f8a702.jpg)
 <br>![](https://image.slidesharecdn.com/greatbookdrive-bydanpink-160104221114/95/great-book-about-motivation-drive-by-dan-pink-3-638.jpg)
 
 # Google 
@@ -35,7 +35,7 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 # The Goal By Eliyahu Goldratt
 * https://en.wikipedia.org/wiki/The_Goal_(novel)
 <br>![](https://upload.wikimedia.org/wikipedia/en/0/0e/The-goal-bookcover.jpg)
-<br>![](https://chronologist.com/assets/images/toc-and-ta-in-software-engineering/FIG-toc-5fs.jpg)
+<br>![five focusing steps](https://chronologist.com/assets/images/toc-and-ta-in-software-engineering/FIG-toc-5fs.jpg)
 
 # Flow
 * https://en.wikipedia.org/wiki/Flow_(psychology)
