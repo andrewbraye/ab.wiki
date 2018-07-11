@@ -16,6 +16,7 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 * Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
 * https://en.wikipedia.org/wiki/Antifragile
 <br>![](https://images-na.ssl-images-amazon.com/images/I/419QSJTZ%2BbL._SX322_BO1,204,203,200_.jpg)
+<br>![](https://cdn-images-1.medium.com/max/2000/1*72Fq-ORm9huR-Tryz5EMEA.png)
 <br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
 <br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
