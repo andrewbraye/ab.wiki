@@ -4,21 +4,32 @@ The Optimists Guide to the Future by Mark Stevenson<br>
 https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 <br>![](https://images.gr-assets.com/books/1358742247l/10346841.jpg)
 
-# Antifragile
-* Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
-* https://en.wikipedia.org/wiki/Antifragile
-<br>![](https://images-na.ssl-images-amazon.com/images/I/419QSJTZ%2BbL._SX322_BO1,204,203,200_.jpg)
-<br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
-<br>![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
-<br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 
 # KanBan
-* KanBan as antifragile 
+* KanBan as antifragile
+* https://www.adventureswithagile.com/2017/02/15/understanding-switch-scrum-kanban/
+<br> ![](https://i1.wp.com/www.adventureswithagile.com/wp-content/uploads/2016/02/Simple-kanban-board-.jpg?fit=2355%2C1404&ssl=1)
 <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
   <br> ![](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 * https://www.linkedin.com/pulse/antifragile-lifestyle-art-making-right-mistakes-ilkka-kakko/
 <br>![](https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398)
 <br>![Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
+<br>![](https://images-na.ssl-images-amazon.com/images/I/51MT4Few%2BIL._SX322_BO1,204,203,200_.jpg)
+
+* Obeya room 
+<br> https://en.wikipedia.org/wiki/Obeya 
+<br> https://www.graphicproducts.com/articles/obeya-in-the-workplace-an-overview/
+<br> http://alexsibaja.blogspot.com/2014/08/obeya-war-room-powerful-visual.html
+<br> http://www.industryweek.com/lean-six-sigma/obeya-brain-lean-enterprise
+<br>![](https://image.slidesharecdn.com/obeya-presentation-150825130415-lva1-app6891/95/obeya-presentation-7-638.jpg?cb=1440508069)
+<br>![](http://1.bp.blogspot.com/-NPDgCRGiGJU/U_48dajBYmI/AAAAAAAAAXA/piq7H6wCtw8/s1600/obeya%2B1.png)
+
+# Antifragile
+* Antifragile Things That Gain From Disorder is a book by Nassim Nicholas Taleb
+* https://en.wikipedia.org/wiki/Antifragile
+<br>![](https://images-na.ssl-images-amazon.com/images/I/419QSJTZ%2BbL._SX322_BO1,204,203,200_.jpg)
+<br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
+<br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
 
 # Google 
 **Work Rules!: Insights from Inside Google**
@@ -63,10 +74,12 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 * Reinventing organisations
 
 # Models
-Self Directed Learning
-http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organizations.html<br>![Self Directed Learning](http://www.eiconsortium.org/images/misc_images/developing_emotionally_intelligent_organizations_figure1.gif)
-
-Rubric - Peergrade
+* Self Directed Learning
+http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organizations.html
+<br>![Self Directed Learning](http://www.eiconsortium.org/images/misc_images/developing_emotionally_intelligent_organizations_figure1.gif)
+* Experience map
+<br>![Experience map](http://www.ux-lady.com/wp-content/uploads/2013/03/time-line-exp-map-starbucks.jpg)
+* Rubric - Peergrade
 ![Rubric](http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
 
 * <br>![]()
