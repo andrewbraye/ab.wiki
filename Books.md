@@ -77,6 +77,10 @@ http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organiza
 <br>![Experience map](http://www.ux-lady.com/wp-content/uploads/2013/03/time-line-exp-map-starbucks.jpg)
 * Rubric - Peergrade
 ![Rubric](http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
+
+* Agile 
+<br>![](https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Organization/Our%20Insights/The%20five%20trademarks%20of%20agile%20organizations%20new/SVGZ_5-trademarks-agile-orgs_ex2.ashx)
+
 * Obeya room / Kanban
 <br> https://en.wikipedia.org/wiki/Obeya 
 <br> https://www.graphicproducts.com/articles/obeya-in-the-workplace-an-overview/
