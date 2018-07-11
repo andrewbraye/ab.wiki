@@ -4,17 +4,15 @@ The Optimists Guide to the Future by Mark Stevenson<br>
 https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 <br>![](https://images.gr-assets.com/books/1358742247l/10346841.jpg)
 
-
 # KanBan
-* KanBan as antifragile
 * https://www.adventureswithagile.com/2017/02/15/understanding-switch-scrum-kanban/
 <br> ![](https://i1.wp.com/www.adventureswithagile.com/wp-content/uploads/2016/02/Simple-kanban-board-.jpg?fit=2355%2C1404&ssl=1)
 <br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
-  <br> ![](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 * https://www.linkedin.com/pulse/antifragile-lifestyle-art-making-right-mistakes-ilkka-kakko/
-<br>![](https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398)
-<br>![Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
 <br>![](https://images-na.ssl-images-amazon.com/images/I/51MT4Few%2BIL._SX322_BO1,204,203,200_.jpg)
+<br>![](https://image.slidesharecdn.com/lkse14andersonaltpathtoagility-140531085050-phpapp01/95/kanban-an-alternative-path-to-agility-lean-kanban-southern-europe-2014-40-638.jpg?cb=1401526398)
+<br>![Depth of Kanban](http://2.bp.blogspot.com/-JsDiiM1RYUU/UUsYxgTcalI/AAAAAAAAEJk/pHiHfrTexkM/s1600/Kanban+-+Depth+of+Kanban+Implementation+-+Instructions2.png)
+
 
 * Obeya room 
 <br> https://en.wikipedia.org/wiki/Obeya 
