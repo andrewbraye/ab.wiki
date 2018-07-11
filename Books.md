@@ -60,9 +60,18 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 *<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
 
 ### New Power <br> 
-*<br> (https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png) <br> 
+* <br>![](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png)
 
 #Books:
+# OKRs
+* Measure what Matters by John Doer
+<br> https://www.goodreads.com/author/list/440138.John_Doerr
+<br>![](https://images.gr-assets.com/books/1521104315l/39286958.jpg)
+* 4dx - Four Disciplines of Execution
+<br>![](https://images.gr-assets.com/books/1521104315l/39286958.jpg)
+<br>![](https://strategicdiscipline.positioningsystems.com/hs-fs/hub/78084/file-15609636-jpg/images/4dx_model_(4_disciplines_of_execution)_chart-resized-600.jpg)
+* Radical Focus
+
 * Lean
 * Agile
 * Back of a Napkin
@@ -78,14 +87,6 @@ http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organiza
 * Rubric - Peergrade
 ![Rubric](http://fclive2013.flatclassroomproject.wikispaces.net/file/view/Pitch%20Rubric.png/434586284/800x434/Pitch%20Rubric.png)
 
-# OKRs
-* Measure what Matters by John Doer
-<br> https://www.goodreads.com/author/list/440138.John_Doerr
-<br>![](https://images.gr-assets.com/books/1521104315l/39286958.jpg)
-* 4dx - Four Disciplines of Execution
-<br>![](https://images.gr-assets.com/books/1521104315l/39286958.jpg)
-<br>![](https://strategicdiscipline.positioningsystems.com/hs-fs/hub/78084/file-15609636-jpg/images/4dx_model_(4_disciplines_of_execution)_chart-resized-600.jpg)
-* Radical Focus
 
 - 
 
