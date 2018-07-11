@@ -17,20 +17,19 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 * https://en.wikipedia.org/wiki/Antifragile
 <br>![](https://images-na.ssl-images-amazon.com/images/I/419QSJTZ%2BbL._SX322_BO1,204,203,200_.jpg)
 <br>![](https://cdn-images-1.medium.com/max/2000/1*72Fq-ORm9huR-Tryz5EMEA.png)
-<br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
 <br>![](https://i1.wp.com/bsahely.com/wp-content/uploads/2017/12/antifragile-chart.png)
-<br> ![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
+<br>![](https://image.slidesharecdn.com/robustresilientantifragileorganizationslkna16dja-160517162948/95/creating-robust-resilient-antifragile-organizations-using-kanban-65-638.jpg)
+<br>![](https://developers.redhat.com/blog/wp-content/uploads/2016/06/fragile-vs-antifragile.png)
 
 # Drive by Daniel Pink
-<br>![](https://image.slidesharecdn.com/greatbookdrive-bydanpink-160104221114/95/great-book-about-motivation-drive-by-dan-pink-3-638.jpg?cb=1451947255)
 <br>![](https://i.pinimg.com/originals/4e/27/d7/4e27d7e915be96873872baba73f8a702.jpg)
 <br>![](https://image.slidesharecdn.com/greatbookdrive-bydanpink-160104221114/95/great-book-about-motivation-drive-by-dan-pink-3-638.jpg)
 
 # Google 
 **Work Rules!: Insights from Inside Google**
-* Project Oxygen:
+* What makes a good manager - Project Oxygen:
 <br>![](https://i.pinimg.com/originals/a0/58/30/a05830e6064b78dce532cfd9978bd955.jpg)
-* Project Aristotle 
+* What makes a good team - Project Aristotle 
 <br>![](https://static1.squarespace.com/static/55e83eb9e4b0942f5aeb3f38/t/58497318f7e0ab2a69b43eaf/1481208697158/Aristotle.jpg)
 
 # The Goal By Eliyahu Goldratt
@@ -45,20 +44,19 @@ https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
 <br>![](https://i.pinimg.com/originals/a2/ca/3d/a2ca3d0cd3fd42989a8d67a77369177a.jpg)
 <br>![](https://newsroom.mediadesign.de/wp-content/uploads/2017/01/flow-02.png)
 
-# Sociocracy
+# We the people and Sociocracy
 * https://en.wikipedia.org/wiki/Sociocracy
-* We the people and Sociocracy <br> ![](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
+<br> ![](https://www.solutionsiq.com/images/gp_sociocracy_sidebar-resized-600.gif)
 <br> ![](https://i1.wp.com/funologist.org/wp-content/uploads/2014/08/decision-evolution.jpg?ssl=1)
 * Consent based decision making. https://agileorganizations.io/ 
 <br> ![](https://i.pinimg.com/originals/7c/c5/d9/7cc5d94dd93fee4d605027d6fc2591e7.jpg)
 <br> ![](https://agileorganizations.io/img/cdm.png)
 <br>![](https://agileorganizations.io/img/big-picture.png)
 
-
-### Big Mind by Geoff Mulgan CEO of Nesta <br>
+# Big Mind by Geoff Mulgan CEO of Nesta <br>
 * https://en.wikipedia.org/wiki/Geoff_Mulgan![New power]<br>https://twitter.com/geoffmulgan/media
 <br>![Big Mind cover](https://press.princeton.edu/sites/default/files/styles/large/public/covers/9780691170794_0.png?itok=_XiSCqRC)<br>
-*<br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
+* <br>![Learning Loops](https://cdn-images-1.medium.com/max/548/1*JUChp3H6K7auEQjQIIQ1PQ.jpeg)
 
 ### New Power <br> 
 * <br>![](https://hbr.org/resources/images/article_assets/2014/11/R1412B_C1.png)
