@@ -6,13 +6,11 @@ BRC
 HOT
 
 **HOT communities?**
-https://newsinitiative.withgoogle.com/dnifund/
+* https://newsinitiative.withgoogle.com/dnifund/
 Rebecca Firth. 
 Ivan gayton
 Rupert Allen
 
 **HOT and MM call facilitation?**
 https://www.nesta.org.uk/project/collective-intelligence-grants/
-Pete Masters
-Simon Johnson
-Luke Caley
+Pete Masters, Simon Johnson, Luke Caley
