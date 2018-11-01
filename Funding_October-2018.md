@@ -10,6 +10,7 @@ HOT
 Rebecca Firth. 
 Ivan gayton
 Rupert Allen
+Heather Leson
 
 **HOT and MM call facilitation?**
 https://www.nesta.org.uk/project/collective-intelligence-grants/
