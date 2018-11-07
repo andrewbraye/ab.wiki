@@ -1,8 +1,4 @@
 <br>https://www.goodreads.com/user/show/47444885-andrew-braye <br>
-# Current:
-The Optimists Guide to the Future by Mark Stevenson<br>
-https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
-<br>![](https://images.gr-assets.com/books/1358742247l/10346841.jpg)
 
 # KanBan
 * https://www.adventureswithagile.com/2017/02/15/understanding-switch-scrum-kanban/
@@ -100,5 +96,8 @@ http://www.eiconsortium.org/reprints/developing_emotionally_intelligent_organiza
 <br>![](https://image.slidesharecdn.com/obeya-presentation-150825130415-lva1-app6891/95/obeya-presentation-7-638.jpg?cb=1440508069)
 <br>![](http://1.bp.blogspot.com/-NPDgCRGiGJU/U_48dajBYmI/AAAAAAAAAXA/piq7H6wCtw8/s1600/obeya%2B1.png)
 
+The Optimists Guide to the Future by Mark Stevenson<br>
+https://www.goodreads.com/book/show/10346841-the-optimists-guide-to-the-future
+<br>![](https://images.gr-assets.com/books/1358742247l/10346841.jpg)
 
 * <br>![]()
